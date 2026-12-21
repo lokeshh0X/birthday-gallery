@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Gallery 🎂</title>
+<style>
+:root{--bg:#10131d;--panel:#1b2030;--text:#f5f6fb;--muted:#aab1c4;--accent:#ff719a;--line:#30384d}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#252b40,var(--bg) 55%);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.wrap{max-width:980px;margin:auto;padding:32px 18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:35px}
+.brand{font-weight:800;letter-spacing:.3px;color:white;text-decoration:none}
+.brand span{color:var(--accent)}
+h1{font-size:clamp(25px,5vw,38px);line-height:1.08;margin:0 0 8px}
+h2{margin:0}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.center{text-align:center;padding:55px 0}
+.panel{background:rgba(27,32,48,.94);border:1px solid var(--line);border-radius:20px;padding:24px;margin:22px 0;box-shadow:0 14px 40px #0003}
+.birthday-heading{text-align:center;padding:18px 10px 28px}
+.birthday-heading p{color:#ff9bb8;font-size:14px;margin:0}
+.gallery-count{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery-card{overflow:hidden;border-radius:14px;background:#20202a;border:1px solid rgba(255,255,255,.08)}
+.gallery-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .3s ease}
+.gallery-card:hover img{transform:scale(1.025)}
+.gallery-info{padding:12px}
+.gallery-name{font-size:13px;overflow-wrap:anywhere;margin-bottom:12px}
+.download-btn{display:block;text-align:center;text-decoration:none;padding:10px;border-radius:8px;background:#e879a1;color:#fff;font-size:13px;font-weight:600}
+.download-btn:hover{background:#d65d89;color:#fff}
+@media(max-width:768px){
+    .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .gallery-info{padding:9px}
+    .download-btn{padding:11px 5px;font-size:12px}
+    .birthday-heading{padding:12px 5px 22px}
+}
+@media(max-width:360px){
+    .gallery-grid{gap:7px}
+    .gallery-info{padding:7px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top">
+    <a class="brand" href="./">MY <span>PHOTO SPACE</span></a>
+</nav>
+
+<section class="birthday-heading">
+    <h1>My Memories ✨</h1>
+    <p>All my favourite moments, shared with you. Take any photo you like! 📸</p>
+</section>
+
+<div class="gallery-count">
+    <h2>My Gallery</h2>
+    <span class="muted small">9 Photos</span>
+</div>
+
+<div class="gallery-grid">
+    <div class="gallery-card">
+        <a href="photos/IMG_20261216_150925.jpg" target="_blank" rel="noopener">
+            <img src="thumbs/IMG_20261216_150925.jpg" alt="IMG_20261216_150925.jpg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">IMG_20261216_150925.jpg</div>
+            <a class="download-btn" href="photos/IMG_20261216_150925.jpg" download="IMG_20261216_150925.jpg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/IMG_20261216_152429.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/IMG_20261216_152429.jpg" alt="IMG_20261216_152429.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">IMG_20261216_152429.jpeg</div>
+            <a class="download-btn" href="photos/IMG_20261216_152429.jpeg" download="IMG_20261216_152429.jpeg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/retouch_2025022613585011.jpg" target="_blank" rel="noopener">
+            <img src="thumbs/retouch_2025022613585011.jpg" alt="retouch_2025022613585011.jpg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">retouch_2025022613585011.jpg</div>
+            <a class="download-btn" href="photos/retouch_2025022613585011.jpg" download="retouch_2025022613585011.jpg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/WhatsApp_Image_2026-12-21_at_10.18.41_PM.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/WhatsApp_Image_2026-12-21_at_10.18.41_PM.jpg" alt="WhatsApp_Image_2026-12-21_at_10.18.41_PM.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">WhatsApp_Image_2026-12-21_at_10.18.41_PM.jpeg</div>
+            <a class="download-btn" href="photos/WhatsApp_Image_2026-12-21_at_10.18.41_PM.jpeg" download="WhatsApp_Image_2026-12-21_at_10.18.41_PM.jpeg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/WhatsApp_Image_2026-12-21_at_10.18.43_PM.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/WhatsApp_Image_2026-12-21_at_10.18.43_PM.jpg" alt="WhatsApp_Image_2026-12-21_at_10.18.43_PM.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">WhatsApp_Image_2026-12-21_at_10.18.43_PM.jpeg</div>
+            <a class="download-btn" href="photos/WhatsApp_Image_2026-12-21_at_10.18.43_PM.jpeg" download="WhatsApp_Image_2026-12-21_at_10.18.43_PM.jpeg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/WhatsApp_Image_2026-12-21_at_10.23.03_PM.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/WhatsApp_Image_2026-12-21_at_10.23.03_PM.jpg" alt="WhatsApp_Image_2026-12-21_at_10.23.03_PM.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">WhatsApp_Image_2026-12-21_at_10.23.03_PM.jpeg</div>
+            <a class="download-btn" href="photos/WhatsApp_Image_2026-12-21_at_10.23.03_PM.jpeg" download="WhatsApp_Image_2026-12-21_at_10.23.03_PM.jpeg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/WhatsApp_Image_2026-12-21_at_10.25.06_PM.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/WhatsApp_Image_2026-12-21_at_10.25.06_PM.jpg" alt="WhatsApp_Image_2026-12-21_at_10.25.06_PM.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">WhatsApp_Image_2026-12-21_at_10.25.06_PM.jpeg</div>
+            <a class="download-btn" href="photos/WhatsApp_Image_2026-12-21_at_10.25.06_PM.jpeg" download="WhatsApp_Image_2026-12-21_at_10.25.06_PM.jpeg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/WhatsApp_Image_2026-12-21_at_10.26.26_PM.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/WhatsApp_Image_2026-12-21_at_10.26.26_PM.jpg" alt="WhatsApp_Image_2026-12-21_at_10.26.26_PM.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">WhatsApp_Image_2026-12-21_at_10.26.26_PM.jpeg</div>
+            <a class="download-btn" href="photos/WhatsApp_Image_2026-12-21_at_10.26.26_PM.jpeg" download="WhatsApp_Image_2026-12-21_at_10.26.26_PM.jpeg">↓ Download</a>
+        </div>
+    </div>
+    <div class="gallery-card">
+        <a href="photos/WhatsApp_Image_2026-12-21_at_10.32.34_PM.jpeg" target="_blank" rel="noopener">
+            <img src="thumbs/WhatsApp_Image_2026-12-21_at_10.32.34_PM.jpg" alt="WhatsApp_Image_2026-12-21_at_10.32.34_PM.jpeg" loading="lazy">
+        </a>
+        <div class="gallery-info">
+            <div class="gallery-name">WhatsApp_Image_2026-12-21_at_10.32.34_PM.jpeg</div>
+            <a class="download-btn" href="photos/WhatsApp_Image_2026-12-21_at_10.32.34_PM.jpeg" download="WhatsApp_Image_2026-12-21_at_10.32.34_PM.jpeg">↓ Download</a>
+        </div>
+    </div>
+</div>
+
+<footer class="center" style="padding:35px 10px 20px;">
+    <p class="muted small">Made By Lokeshh ❤️ 2026</p>
+</footer>
+<footer class="muted small" style="text-align:center;margin-top:24px">Made for sharing memories ✨</footer>
+</div>
+</body>
+</html>
